@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <g>
+  <rect width="64" height="64" rx="12" fill="#1f5c3a"/>
+  <path d="M18 14h30v9H28v6h-10z" fill="#d4a21f"/>
+  <path d="M18 29h10v21H18z" fill="#d4a21f"/>
+  <path d="M33 31l15 8.5-15 8.5z" fill="#fbf8f1"/></g>
+  <text x="76" y="43" font-family="Lora, Georgia, Segoe UI, serif" font-size="30" font-weight="700" fill="#fbf8f1">Facto</text>
+  <rect x="152" y="18" width="46" height="30" rx="7" fill="#d4a21f"/>
+  <text x="175" y="40" text-anchor="middle" font-family="Lora, Georgia, Segoe UI, serif" font-size="20" font-weight="700" fill="#12301f">TV</text>
+</svg>

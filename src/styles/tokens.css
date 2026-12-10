@@ -1,0 +1,54 @@
+/* Facto TV design tokens: warm-white page, forest-green main, gold accent, 6-10px corners */
+:root {
+  --bg: #fbf8f1;
+  --bg-2: #f3eee1;
+  --bg-3: #ebe4d1;
+  --panel: #ffffff;
+  --panel-2: #fffdf7;
+  --surface: rgba(255, 255, 255, 0.9);
+  --surface-2: rgba(255, 255, 255, 0.95);
+  --border: rgba(30, 60, 40, 0.14);
+  --border-strong: rgba(30, 60, 40, 0.28);
+
+  --text: #1b2a21;
+  --text-2: #34483b;
+  --muted: #566a5d;
+
+  --c1: #1f5c3a;        /* forest green */
+  --c1-deep: #154429;
+  --c2: #d4a21f;        /* gold */
+  --c3: #7a5a07;        /* dark gold for text */
+  --c3-soft: #6b4f05;
+  --ink: #14291d;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #b3261e;
+  --warn: #8a5a00;
+
+  --grad: #1f5c3a;
+  --grad-warm: #d4a21f;
+  --grad-text: linear-gradient(#1f5c3a, #1f5c3a);
+  --shadow: 0 6px 18px -14px rgba(20, 40, 28, 0.35);
+  --glow: none;
+  --lift: 0 10px 24px -16px rgba(20, 40, 28, 0.4);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 5px;
+  --r: 7px;
+  --r-lg: 10px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: light;
+}

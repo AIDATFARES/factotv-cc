@@ -1,0 +1,103 @@
+/* =====================================================================
+   Facto TV overrides: warm-white page, forest-green + gold, calm sections
+   ===================================================================== */
+body { background: var(--bg); color: var(--text); }
+h1, h2, h3, h4 { font-weight: 700; }
+::selection { background: rgba(212, 162, 31, 0.4); color: var(--ink); }
+.skip-link { background: var(--c2); color: var(--ink); }
+
+/* header: solid light bar */
+.site-header, .site-header.is-scrolled { background: rgba(251, 248, 241, 0.97); border-bottom: 1px solid var(--border); box-shadow: none; }
+.site-header.menu-open { background: #fbf8f1; }
+.mobile-menu { background: #fbf8f1; }
+.mi-logo__sub { background: var(--c2); color: var(--ink); }
+.mi-nav__link { color: var(--text-2); }
+.mi-nav__link:hover { color: var(--c1); }
+.mi-nav__panel ul { background: #fff; box-shadow: 0 16px 34px -20px rgba(20, 40, 28, 0.4); }
+
+/* buttons: green main, gold hover ring none */
+.btn--primary { background: var(--c1); color: #fff; --btn-fg: #fff; box-shadow: none; animation: none; }
+.btn--primary:hover { background: var(--c1-deep); box-shadow: none; }
+.btn--primary svg { color: #fff; }
+.btn--primary::after, .btn--warm::after, .btn--wa::after, .btn--wa-outline::after { display: none; }
+.btn--secondary { --btn-bg: #fff; --btn-bd: rgba(31, 92, 58, 0.45); --btn-fg: var(--c1); }
+.btn--secondary:hover { --btn-bg: rgba(31, 92, 58, 0.08); --btn-bd: var(--c1); }
+.btn--ghost { --btn-fg: var(--c1); }
+.btn--wa { --btn-fg: #052410; }
+.btn--wa-outline { --btn-fg: #0b6a33; --btn-bd: rgba(11, 106, 51, 0.5); --btn-bg: #fff; }
+.text-link { color: var(--c1); }
+.eyebrow { color: var(--c3); }
+.eyebrow::before { background: var(--c2); box-shadow: none; }
+
+/* sections: page colour + one slightly deeper warm tone */
+.section--alt { background: var(--bg-2); border-block: 1px solid var(--border); }
+.specs { background: #1f5c3a; border-block: 0; color: #fff; }
+.specs__list strong { color: #fff; }
+.specs__list span { color: #d3e3d8; }
+.specs__list svg { color: var(--c2); }
+.specs__list li:not(:nth-child(4n + 1)), .specs__list li:nth-child(n + 5), .specs__list li:nth-child(even) { border-color: rgba(255, 255, 255, 0.22); }
+.specs::before, .specs::after { display: none; }
+.page-hero { background: var(--bg-2); border-bottom: 1px solid var(--border); }
+.card, .step, .promise, .faq-item, .post-card, .device-card, .jump__item, .step-list li, .mini-steps li, .plan-card, .gallery-cta, .calc__inputs, .pack__left, .pack__right, .calc__out, .help-toc, .table-wrap { background: #fff; }
+.plan-card--star { background: #fffdf4; border: 2px solid var(--c1); }
+.plan-card__badge { background: var(--c2); color: var(--ink); }
+.plan-card__save { background: rgba(212, 162, 31, 0.16); color: #5e4604; }
+.plan-card__pm strong { color: var(--c1); }
+.plan-card__order { color: var(--c1); }
+.card--hover:hover, .device-card:hover, .post-card:hover { box-shadow: var(--lift); border-color: var(--border-strong); }
+.cta-band { background: #174a2f; color: #f4f7f2; border-radius: var(--r-lg); }
+.cta-band h2, .cta-band p { color: #f4f7f2; }
+.cta-band a:not(.btn) { color: #f1d27a; }
+.cta-band .btn--primary { background: var(--c2); color: var(--ink); --btn-fg: var(--ink); }
+.cta-band .btn--primary svg { color: var(--ink); }
+.cta-band .btn--wa-outline { --btn-bg: transparent; --btn-fg: #fff; --btn-bd: rgba(255, 255, 255, 0.6); }
+.cta-band .btn--secondary { --btn-bg: transparent; --btn-fg: #fff; --btn-bd: rgba(255, 255, 255, 0.6); }
+.resell-teaser { background: #fff; border: 1px solid var(--border); }
+.resell-teaser__list li { background: var(--bg-2); border: 1px solid var(--border); }
+.faq-item.is-open { background: #fffdf4; }
+.gallery-cta { border-left: 3px solid var(--c2); }
+
+/* hero over the photo: dark green overlay, centred copy */
+.lu-hero__shade { background: linear-gradient(180deg, rgba(8, 28, 17, 0.72), rgba(8, 28, 17, 0.62)); }
+.lu-hero .btn--outline, .lu-hero .btn--wa-outline, .lu-hero .btn--wa { --btn-bg: rgba(8, 28, 17, 0.5); --btn-fg: #fff; --btn-bd: rgba(255, 255, 255, 0.75); }
+.lu-hero .btn--primary { background: var(--c2); color: var(--ink); --btn-fg: var(--ink); }
+.lu-hero .btn--primary:hover { background: #e2b43a; }
+.lu-hero .btn--primary svg { color: var(--ink); }
+.lu-hero .mi-hero__pill { background: rgba(8, 28, 17, 0.7); border-color: rgba(255, 255, 255, 0.4); color: #f3f6f2; }
+.lu-hero .mi-hero__pill b { background: var(--c2); color: var(--ink); }
+
+/* footer: deep forest */
+.site-footer { background: #12301f; color: #d7e4da; border-top: 0; }
+.site-footer a, .site-footer p, .site-footer li { color: #d7e4da; }
+.site-footer a:hover { color: #f1d27a; }
+.footer-strip { display: none; }
+.footer-top__title, .footer-col__title { color: #fff; }
+.site-footer .mi-logo__name { color: #fff; }
+.site-footer .btn--wa { --btn-fg: #052410; }
+.footer-region li { border-color: rgba(255, 255, 255, 0.3); }
+.footer-bottom, .footer-main, .footer-top { border-color: rgba(255, 255, 255, 0.14); }
+
+/* poster reel: one slow row */
+.reel { overflow: hidden; padding: 6px 0; }
+.reel__track { list-style: none; margin: 0; padding: 0; display: flex; width: max-content; animation: fcReel 120s linear infinite; }
+.reel:hover .reel__track { animation-play-state: paused; }
+.reel__track li { flex: 0 0 auto; margin-right: 12px; }
+.reel__track img { display: block; width: 130px; height: 195px; object-fit: cover; border-radius: var(--r-sm); border: 1px solid var(--border); }
+@keyframes fcReel { to { transform: translateX(calc(-50% - 6px)); } }
+@media (max-width: 600px) { .reel__track img { width: 100px; height: 150px; } }
+@media (prefers-reduced-motion: reduce) {
+  .reel { overflow-x: auto; }
+  .reel__track { animation: none; }
+  .reel__track li[aria-hidden='true'] { display: none; }
+}
+
+/* contrast fixes on the dark green blocks */
+.site-footer .footer-top__title { color: #fff !important; }
+.site-footer .footer-top p { color: #d7e4da; }
+.site-footer a.btn { color: var(--btn-fg); }
+.site-footer a.btn:hover { color: var(--btn-fg); padding-left: 0; }
+.cta-band p, .cta-band h2, .prose .cta-band p, .article .cta-band p, .article-body .cta-band p { color: #f4f7f2 !important; }
+.calc__out { background: #fff; border: 1px solid var(--border-strong); }
+.calc__row--total strong { color: var(--c1); }
+.pack__right { background: #fffdf4; border-color: var(--border-strong); }
+.site-footer { padding-top: 48px; margin-top: 0; }
